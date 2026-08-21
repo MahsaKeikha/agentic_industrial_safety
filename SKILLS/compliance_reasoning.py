@@ -1,0 +1,1 @@
+def apply(x): return {"compliance_reasoning":x}

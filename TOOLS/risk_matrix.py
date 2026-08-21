@@ -1,0 +1,1 @@
+def score(severity,likelihood): return severity*likelihood

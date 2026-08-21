@@ -1,0 +1,1 @@
+def register(x): return [{"incident":v,"reviewed":False} for v in x]

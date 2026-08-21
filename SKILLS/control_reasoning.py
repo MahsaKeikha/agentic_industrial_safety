@@ -1,0 +1,1 @@
+def apply(x): return {"control_reasoning":x}

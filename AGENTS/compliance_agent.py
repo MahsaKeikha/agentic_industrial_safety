@@ -1,0 +1,1 @@
+def run(c): return {"agent":"compliance","requirements":c.get("requirements",[])}
